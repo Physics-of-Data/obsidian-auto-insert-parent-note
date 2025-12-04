@@ -1,0 +1,17 @@
+# Build output
+main.js
+
+# npm
+node_modules/
+package-lock.json
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Plugin data
+data.json
