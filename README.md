@@ -1,6 +1,6 @@
 # Auto Insert Parent Note
 
-An Obsidian plugin that allows you to create child notes with automatic parent link insertion via the context menu.
+An Obsidian plugin that allows you to create child notes with automatic parent link insertion in the frontmatter or note body via the context menu.
 
 ## Features
 
